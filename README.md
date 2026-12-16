@@ -32,16 +32,16 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-15 by Qatar Central Bank — 7 rates. Updated 2026-12-16.</summary>
+<summary>Table as text: published 2026-12-16 by Qatar Central Bank — 7 rates. Updated 2026-12-16.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | QAR | reference | 2.3534 |
-| CAD | QAR | reference | 2.5267 |
-| CHF | QAR | reference | 4.1994 |
-| EUR | QAR | reference | 3.9141 |
-| GBP | QAR | reference | 4.6831 |
-| HKD | QAR | reference | 0.4653 |
+| AUD | QAR | reference | 2.3385 |
+| CAD | QAR | reference | 2.5237 |
+| CHF | QAR | reference | 4.1903 |
+| EUR | QAR | reference | 3.9154 |
+| GBP | QAR | reference | 4.6709 |
+| HKD | QAR | reference | 0.4655 |
 | USD | QAR | reference | 3.64 |
 
 </details>
